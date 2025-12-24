@@ -1,0 +1,8 @@
+
+{
+  "name": "Cinematic Gesture Christmas Tree",
+  "description": "A high-end 3D Christmas tree experience controlled by hand gestures, featuring cinematic bloom, photo clouds, and dynamic transitions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
